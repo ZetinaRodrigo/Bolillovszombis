@@ -1,0 +1,41 @@
+package com.example.integradora.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Dark Theme Colors
+val BackgroundDark = Color(0xFF14102F)
+val SurfaceDark = Color(0xFF2A2347)
+val SurfaceVariantDark = Color(0xFF362D59)
+val PrimaryGreen = Color(0xFF7CC635)
+val PrimaryContainerDark = Color(0xFF223611)
+val OnPrimaryContainerDark = Color(0xFFF4ECD8)
+val SecondaryOrange = Color(0xFFF29A2E)
+val SecondaryContainerDark = Color(0xFF42290B)
+val OnSecondaryContainerDark = Color(0xFFF4ECD8)
+val TertiaryCream = Color(0xFFFFE3A3)
+val TertiaryContainerDark = Color(0xFF453D2A)
+val OnTertiaryContainerDark = Color(0xFF14102F)
+val OutlineGold = Color(0xFFC98A3B)
+val ErrorRed = Color(0xFFE03A3A)
+val OnBackgroundCream = Color(0xFFF4ECD8)
+val OnSurfaceVariantLila = Color(0xFFA79BD6)
+val OnPrimaryDark = Color(0xFF14102F)
+
+// Light Theme Colors
+val BackgroundLight = Color(0xFFF4ECD8)
+val SurfaceLight = Color(0xFFE9DDBD)
+val SurfaceVariantLight = Color(0xFFDFCFAB)
+val PrimaryGreenLight = Color(0xFF356B10)
+val PrimaryContainerLight = Color(0xFFC7EC98)
+val OnPrimaryContainerLight = Color(0xFF14102F)
+val SecondaryOrangeLight = Color(0xFF9A4A00)
+val SecondaryContainerLight = Color(0xFFFFD8B3)
+val OnSecondaryContainerLight = Color(0xFF14102F)
+val TertiaryCreamLight = Color(0xFF7A5200)
+val TertiaryContainerLight = Color(0xFFFFE3A3)
+val OnTertiaryContainerLight = Color(0xFF14102F)
+val OutlineGoldLight = Color(0xFF8A5A2B)
+val ErrorRedLight = Color(0xFFB3261E)
+val OnBackgroundDarkText = Color(0xFF1E1838)
+val OnSurfaceVariantDarkLila = Color(0xFF5B4F7A)
+val OnPrimaryLightText = Color(0xFFF4ECD8)
