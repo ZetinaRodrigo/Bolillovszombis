@@ -2,7 +2,6 @@ package com.example.integradora.ui.theme
 
 import androidx.compose.ui.graphics.Color
 
-// Dark Theme Colors
 val BackgroundDark = Color(0xFF14102F)
 val SurfaceDark = Color(0xFF2A2347)
 val SurfaceVariantDark = Color(0xFF362D59)
@@ -21,7 +20,6 @@ val OnBackgroundCream = Color(0xFFF4ECD8)
 val OnSurfaceVariantLila = Color(0xFFA79BD6)
 val OnPrimaryDark = Color(0xFF14102F)
 
-// Light Theme Colors
 val BackgroundLight = Color(0xFFF4ECD8)
 val SurfaceLight = Color(0xFFE9DDBD)
 val SurfaceVariantLight = Color(0xFFDFCFAB)

@@ -75,7 +75,6 @@ fun AppNavigation(
                 ModalDrawerSheet(
                     drawerContainerColor = drawerBackgroundColor,
                 ) {
-                    // Encabezado con imagen bg_street y degradado
                     Box(
                         modifier = Modifier
                             .fillMaxWidth()
@@ -109,7 +108,6 @@ fun AppNavigation(
                         thickness = 2.dp,
                     )
 
-                    // Opciones del menú
                     val menuItems = listOf(
                         Triple("PRINCIPAL", AppScreen.Main, currentScreen is AppScreen.Main),
                         Triple("TIENDA", AppScreen.Store, currentScreen is AppScreen.Store),
@@ -152,7 +150,6 @@ fun AppNavigation(
                         modifier = Modifier.padding(vertical = 8.dp),
                     )
 
-                    // Cerrar sesión
                     NavigationDrawerItem(
                         label = {
                             Text(

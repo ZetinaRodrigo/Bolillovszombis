@@ -63,7 +63,6 @@ fun LoginScreen(
                 .verticalScroll(rememberScrollState()),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            // Cabecera con portada del juego (incluye logo) y degradado
             Box(
                 modifier = Modifier
                     .fillMaxWidth()

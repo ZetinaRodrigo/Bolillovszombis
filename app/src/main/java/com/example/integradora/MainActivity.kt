@@ -21,12 +21,10 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         setContent {
             val context = LocalContext.current
-            // Leer la preferencia guardada al iniciar la aplicación (predeterminado: oscuro)
             var isDarkTheme by rememberSaveable {
                 mutableStateOf(ThemePreferences.readDarkTheme(context))
             }
 
-            // Actualiza las barras del sistema dinámicamente según el tema activo
             LaunchedEffect(isDarkTheme) {
                 enableEdgeToEdge(
                     statusBarStyle = if (isDarkTheme) {
@@ -42,13 +40,11 @@ class MainActivity : ComponentActivity() {
                 )
             }
 
-            // Aplicar el tema seleccionado a la app y pasar el control a AppNavigation
             IntegradoraTheme(darkTheme = isDarkTheme) {
                 AppNavigation(
                     isDarkTheme = isDarkTheme,
                     onDarkThemeChange = { newValue ->
                         isDarkTheme = newValue
-                        // Guardar la preferencia en SharedPreferences
                         ThemePreferences.saveDarkTheme(context, newValue)
                     },
                 )

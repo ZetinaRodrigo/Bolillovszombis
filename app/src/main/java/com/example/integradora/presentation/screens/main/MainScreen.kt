@@ -118,7 +118,7 @@ fun MainScreen(
                 ) {
                     NavigationBarItem(
                         selected = true,
-                        onClick = { /* Ya estamos en Principal */ },
+                        onClick = { },
                         icon = { Text(text = "🏠") },
                         label = {
                             Text(
@@ -165,7 +165,6 @@ fun MainScreen(
             horizontalArrangement = Arrangement.spacedBy(12.dp),
             verticalArrangement = Arrangement.spacedBy(12.dp),
         ) {
-            // Saludo ocupando 2 columnas
             item(span = { GridItemSpan(2) }) {
                 Text(
                     text = "HOLA, ${displayName.uppercase()}",
@@ -177,7 +176,6 @@ fun MainScreen(
             }
 
             if (uiState.isLoading) {
-                // Estado de Carga
                 item(span = { GridItemSpan(2) }) {
                     GameCard(
                         modifier = Modifier.fillMaxWidth(),
@@ -198,7 +196,6 @@ fun MainScreen(
                     }
                 }
             } else if (uiState.errorMessage != null) {
-                // Estado de Error
                 item(span = { GridItemSpan(2) }) {
                     GameCard(
                         modifier = Modifier.fillMaxWidth(),
@@ -227,7 +224,6 @@ fun MainScreen(
             } else if (uiState.profile != null) {
                 val profile = uiState.profile!!
 
-                // Tarjeta 1: ZOMBIS
                 item {
                     GameCard(
                         modifier = Modifier.fillMaxWidth(),
@@ -255,7 +251,6 @@ fun MainScreen(
                     }
                 }
 
-                // Tarjeta 2: PARTIDAS
                 item {
                     GameCard(
                         modifier = Modifier.fillMaxWidth(),
@@ -283,7 +278,6 @@ fun MainScreen(
                     }
                 }
 
-                // Tarjeta 3: RÉCORD
                 item {
                     GameCard(
                         modifier = Modifier.fillMaxWidth(),
@@ -318,7 +312,6 @@ fun MainScreen(
                     }
                 }
 
-                // Tarjeta 4: TIEMPO
                 item {
                     GameCard(
                         modifier = Modifier.fillMaxWidth(),

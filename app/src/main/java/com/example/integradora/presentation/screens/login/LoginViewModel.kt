@@ -57,7 +57,6 @@ class LoginViewModel : ViewModel() {
                 val token = loginResult.getOrNull() ?: ""
                 SessionManager.setToken(token)
 
-                // Obtener perfil del cliente
                 val customerResult = CustomerRepository.getCustomer(token)
                 if (customerResult.isSuccess) {
                     val customer = customerResult.getOrNull()
@@ -80,7 +79,6 @@ class LoginViewModel : ViewModel() {
                             )
                         }
                     } else {
-                        // Con cualquier otro error, entra igual y usa "SOBREVIVIENTE"
                         SessionManager.setCustomer(null)
                         _uiState.update {
                             it.copy(

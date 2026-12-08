@@ -53,7 +53,6 @@ fun CharacterCard(
             modifier = Modifier.padding(12.dp),
             horizontalAlignment = Alignment.CenterHorizontally,
         ) {
-            // Placeholder cuadrado para la imagen usando la inicial
             Box(
                 modifier = Modifier
                     .size(60.dp)
